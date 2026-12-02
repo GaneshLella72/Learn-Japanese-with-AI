@@ -1,0 +1,51 @@
+
+japanese,romaji,english,intent,tutor_response
+こんにちは,Konnichiwa,Hello,greeting,こんにちは！元気ですか？
+おはよう,Ohayou,Good morning,greeting,おはようございます！
+おはようございます,Ohayou gozaimasu,Good morning,greeting,おはようございます！
+こんばんは,Konbanwa,Good evening,greeting,こんばんは！
+はじめまして,Hajimemashite,Nice to meet you,greeting,はじめまして！
+私は学生です,Watashi wa gakusei desu,I am a student,self_introduction,そうですか！何を勉強していますか？
+私はインド人です,Watashi wa Indo-jin desu,I am Indian,self_introduction,いいですね！
+私はガネーシュです,Watashi wa Ganesh desu,I am Ganesh,self_introduction,よろしくお願いします！
+私は大学生です,Watashi wa daigakusei desu,I am a university student,self_introduction,大学で何を勉強していますか？
+私の名前はガネーシュです,Watashi no namae wa Ganesh desu,My name is Ganesh,self_introduction,よろしくお願いします！
+お名前は何ですか,Onamae wa nan desu ka,What is your name,asking_name,私の名前はニホンゴAIです！
+お名前を教えてください,Onamae o oshiete kudasai,Please tell me your name,asking_name,もちろんです！
+あなたの名前は何ですか,Anata no namae wa nan desu ka,What is your name,asking_name,私はニホンゴAIです！
+名前は何ですか,Namae wa nan desu ka,What is the name,asking_name,名前はニホンゴAIです！
+先生のお名前は何ですか,Sensei no onamae wa nan desu ka,What is the teacher's name,asking_name,私はあなたの日本語の先生です！
+ありがとう,Arigatou,Thank you,gratitude,どういたしまして！
+ありがとうございます,Arigatou gozaimasu,Thank you very much,gratitude,いいえ！どういたしまして！
+どうもありがとう,Doumo arigatou,Thanks a lot,gratitude,こちらこそ！
+助かりました,Tasukarimashita,That helped me,gratitude,お役に立ててうれしいです！
+本当にありがとう,Hontou ni arigatou,Thank you very much,gratitude,どういたしまして！
+駅はどこですか,Eki wa doko desu ka,Where is the station,directions,駅はあそこです！
+トイレはどこですか,Toire wa doko desu ka,Where is the toilet,directions,トイレは右側です！
+学校はどこですか,Gakkou wa doko desu ka,Where is the school,directions,学校は近くにあります！
+駅までどう行きますか,Eki made dou ikimasu ka,How do I get to the station,directions,まっすぐ行ってください！
+ここはどこですか,Koko wa doko desu ka,Where is this place,directions,ここは日本語の学習教室です！
+水をください,Mizu o kudasai,Please give me water,food_order,はい！どうぞ！
+ラーメンをください,Ramen o kudasai,Please give me ramen,food_order,かしこまりました！
+メニューをお願いします,Menyuu o onegaishimasu,Menu please,food_order,はい！メニューです！
+コーヒーをください,Koohii o kudasai,Please give me coffee,food_order,はい！どうぞ！
+これはいくらですか,Kore wa ikura desu ka,How much is this,food_order,これは五百円です！
+おはようございます,Ohayou gozaimasu,Good morning,greeting,おはようございます！今日も日本語を勉強しましょう！
+こんばんは,Konbanwa,Good evening,greeting,こんばんは！今日は何を勉強しますか？
+やあ,Yaa,Hi,greeting,やあ！元気ですか？
+私は学生です,Watashi wa gakusei desu,I am a student,self_introduction,そうですか！何を勉強していますか？
+私はインド人です,Watashi wa Indo-jin desu,I am Indian,self_introduction,そうですか！インドについて教えてください！
+大学生です,Daigakusei desu,I am a university student,self_introduction,いいですね！大学で何を勉強していますか？
+お名前を教えてください,Onamae o oshiete kudasai,Please tell me your name,asking_name,私の名前は日本語AIです！
+あなたの名前は何ですか,Anata no namae wa nan desu ka,What is your name,asking_name,私の名前は日本語AIです！
+名前は何, Namae wa nan,What is the name,asking_name,名前について聞いていますね！
+どうもありがとうございます,Doumo arigatou gozaimasu,Thank you very much,gratitude,どういたしまして！
+どうも,Doumo,Thanks,gratitude,いいえ！どういたしまして！
+ありがとうございます,Arigatou gozaimasu,Thank you,gratitude,どういたしまして！
+トイレはどこですか,Toire wa doko desu ka,Where is the toilet,directions,トイレはあそこです！
+学校はどこですか,Gakkou wa doko desu ka,Where is the school,directions,学校は駅の近くです！
+ここはどこですか,Koko wa doko desu ka,Where is this place,directions,ここは日本語の勉強場所です！
+お茶をください,Ocha o kudasai,Please give me tea,food_order,はい！お茶をどうぞ！
+コーヒーをください,Koohii o kudasai,Please give me coffee,food_order,はい！コーヒーをどうぞ！
+水をお願いします,Mizu o onegaishimasu,Water please,food_order,はい！お水をどうぞ！
+
